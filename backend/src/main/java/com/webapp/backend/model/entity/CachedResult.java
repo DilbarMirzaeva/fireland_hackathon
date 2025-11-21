@@ -25,4 +25,12 @@ public class CachedResult {
     private String source;
 
     private LocalDateTime cachedAt = LocalDateTime.now();
+
+    public CachedResult(String query, String title, String url, String source) {
+        this.query = query;
+        this.title = title;
+        this.url = url;
+        this.source = source;
+        this.cachedAt = LocalDateTime.now();
+    }
 }
